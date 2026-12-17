@@ -1,0 +1,17 @@
+{
+  "name": "shuttleplan-server",
+  "version": "1.0.0",
+  "description": "ShuttlePlan backend - badminton coaches build trainings from a shared library of exercises",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "express": "^5.2.1"
+  }
+}
